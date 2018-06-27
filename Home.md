@@ -4,7 +4,7 @@ The main event in this GitHub project is a 512K RAM Expansion card for the Amstr
 
 In fact there are several mini-projects in here:
 
-  * [CPC 512K RAM Expansion Card](https://github.com/revaldinho/cpc_ram_expansion/blob/master/cpc_ram_expansion/README.md)
+  * [CPC 512K RAM Expansion Card](https://github.com/revaldinho/cpc_ram_expansion/wiki/CPC-512K-RAM-Expansion)
   * [CPC 4 ROM Expansion Card](https://github.com/revaldinho/cpc_ram_expansion/blob/master/cpc_fourrom/README.md )
   * [CPC 6 ROM Expansion Card](https://github.com/revaldinho/cpc_ram_expansion/blob/master/cpc_sixrom/README.md )
   * [CPC 3 slot expansion backplane](https://github.com/revaldinho/cpc_ram_expansion/blob/master/cpc_backplane/README.md "CPC 3 slot expansion backplane")
@@ -35,7 +35,7 @@ This board uses only standard 74 Series logic ICs and a single SRAM chip. There 
 
 This card supports all 6128, 464 Plus and 6128 Plus machines but is _not_ suitable for the older 464 and 664 computers. 
 
-The card is available directly from me - pm me via the [CPC Wiki Forum](http://www.cpcwiki.eu/forum) - or directly from SeeedStudio via their [Seeed Gallery](https://www.seeedstudio.com/gallery-index.html) pages.
+The PCB is available directly from me - pm me via the [CPC Wiki Forum](http://www.cpcwiki.eu/forum) - or directly from SeeedStudio via their [Seeed Gallery](https://www.seeedstudio.com/gallery-index.html) pages.
 
 The card has a [Mother MX4](http://www.cpcwiki.eu/forum/amstrad-cpc-hardware/mother-x4-board/) standard box connector rather than an edge connector. So to use the board you will need a Mother X4 or compatible expansion card. One possibility is to use my own [CPC 3 slot expansion backplane](https://github.com/revaldinho/cpc_ram_expansion/blob/master/cpc_backplane/README.md): again it's easily assembled and the PCBs are available directly from me or via [Seeed's Gallery](https://www.seeedstudio.com/gallery-index.html). Other options are [CPCCONMX4](https://oshpark.com/shared_projects/3yA33GYO) - a single slot card which plugs directly into the CPC edge connector - or [LambdaMikel's Expansion](http://www.cpcwiki.eu/forum/amstrad-cpc-hardware/motherx4-alternative-for-cpc-464-users) - a 4 slot version which replicates the edge connector.
 
@@ -163,4 +163,3 @@ All in all then a mixed result. Having the Silicon Disk in AMSDOS and particular
 <img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_512K_RAM_top_v1.01.png" alt="V1.01 PCB Image" width="640">
 <img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_512K_RAM_SN74_Eagle_top_v2.01.png" alt="V2.01 PCB Image from Eagle" width="800">
 <img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_512K_RAM_SN74_top_v2.01.png" alt="V2.01 PCB Image" width="800">
-
