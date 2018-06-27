@@ -1,4 +1,4 @@
-# Amstrad CPC 512KByte RAM Expansion Card
+# Amstrad CPC 512K RAM Expansion Card
 
 This is a small project which contains three different implementations of a DK'Tronics compatible 512K Byte RAM expansion card for the Amstrad CPC computers.
 
@@ -34,12 +34,12 @@ The bank switching schemes for the 6128 and Plus machines are illustrated in the
   * '-' indicates access to internal RAM
   * 0-3 indicate access to the relevant block in the selected external bank
   
-  |  Address\bbb  | 000  |  001  |  010  |  011  |  100  |  101  |  110  |  011  |
-  | ------------- | ---- | ----- | ----- | ----- | ----- | ----- | ----- | ----- |
-  |  1100-1111    |  -   |   3   |   3   |   3   |   -   |   -   |   -   |   -   |
-  |  1000-1011    |  -   |   -   |   2   |   -   |   -   |   -   |   -   |   -   |
-  |  0100-0111    |  -   |   -   |   1   |  **   |   0   |   1   |   2   |   3   |
-  |  0000-0011    |  -   |   -   |   0   |   -   |   -   |   -   |   -   |   -   |
+  |  Address\bbb      | 000  |  001  |  010  |  011  |  100  |  101  |  110  |  011  |
+  | ----------------- | ---- | ----- | ----- | ----- | ----- | ----- | ----- | ----- |
+  |  0xC000-0xFFFF    |  -   |   3   |   3   |   3   |   -   |   -   |   -   |   -   |
+  |  0x8000-0xBFFF    |  -   |   -   |   2   |   -   |   -   |   -   |   -   |   -   |
+  |  0x4000-0x7FFF    |  -   |   -   |   1   |  **   |   0   |   1   |   2   |   3   |
+  |  0x0000-0x3FFF    |  -   |   -   |   0   |   -   |   -   |   -   |   -   |   -   |
  
 Note that bank 0 would normally select the single 64K expansion bank already in a 6128, but when the card is attached this bank is disabled and the first bank in the external expansion is accessed instead. In any case the total memory available with the card fitted is 576KBytes: the 64K internal RAM and the 512K external.
 
