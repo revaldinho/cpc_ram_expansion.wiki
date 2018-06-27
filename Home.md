@@ -1,5 +1,3 @@
-Welcome to the cpc_ram_expansion wiki!
-
 # Amstrad CPC RAM Expansion
 
 The main event in this GitHub project is a 512K RAM Expansion card for the Amstrad CPC computers from the 1980s.
