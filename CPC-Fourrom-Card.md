@@ -6,9 +6,15 @@ The board will co-exist with other ROM cards and uses DIP switches to enable or 
 
 This card isn't recommended for new builds - better to use the [CPC Sixrom Card](https://github.com/revaldinho/cpc_ram_expansion/wiki/CPC-Sixrom-Card) instead which fits another socket into a board barely any larger. However, this card does have one small advantage over the larger one: it can make full use of 32K EEPROM and EPROM parts using the standard firmware and DIP selections.
 
+# ROM Selection Logic
+
+The ROM selection logic is contained inside a Xilinx XC9535 or XC9572 CPLD.
+
+ROMs are selected by writing an 8 bit ROM ID to any IO port address with bit A13 low.
+
 # ROM Sockets
 
-Each ROM socket can take 
+Each ROM socket can take any one of
 
   * a 2764 8K EPROM
   * a 27128 16K EPROM (the classic AMSTRAD ROM size)
@@ -41,8 +47,6 @@ DIP switches 5-6 select the ROM numbers to be assigned to each socket as follows
   OFF  | ON   | ROM 1, ROM 2 | ROM 3, ROM 4 | First ROM Bank
   ON   | OFF  | ROM 5, ROM 6 | ROM 9, ROM 14 |  Additional slots in first bank and second bank
   ON   | ON   | ROM 10, ROM 11 | ROM 12, ROM 13 | FutureOS compatible slots in bank 2
-
-The odd looking selection of ROM numbers on the third configuration above has been chosen to allow mixed installations of the sixrom and fourrom cards.
 
 Finally the DIP switches 7 and 8 enable full use of 27256 EPROMS by switching the MSB of the address to pin 27.
  
