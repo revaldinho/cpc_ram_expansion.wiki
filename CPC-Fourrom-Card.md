@@ -59,3 +59,11 @@ Finally the DIP switches 7 and 8 enable full use of 27256 EPROMS by switching th
 
 The 27256 EPROM needs to have the MSB of the address on pin 27, but the 28C256 uses that pin for the write enable (WE*) control signal. Switching on DIP7 (or DIP8) will mean that a 28C256 in SKT01 (or SKT02) will be corrupted. No electrical damage will occur but the EEPROM contents will be lost.
 
+## Building the Board
+
+Unfortunately the PLCC44 packaged parts for the XC9536 or XC9572 CPLDs are now obsolete. However they are still available from various sellers, including UTSource.com. In particular the XC9536 can still be had for around 3GBP in 2018 and that part is easily large enough to accommodate the logic for either the cpc_sixrom or cpc_fourrom boards.
+
+## Gallery
+
+<img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_FOURROM_Eagle_V1.00.png" alt="Eagle Board Layout" width="640">
+<img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_FOURROM_top_V1.00.png" alt="OSHPark Board Image" width="640">
