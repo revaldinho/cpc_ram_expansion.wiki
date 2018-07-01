@@ -44,5 +44,6 @@ DIP switches 7-8 select the ROM numbers to be assigned to each socket as follows
 ## Gallery
 
 <img src=https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_SIXROM_photo1.jpg width=800>
+<img src=https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_SIXROM_place.png width=800>
 
 
