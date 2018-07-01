@@ -10,11 +10,14 @@ All variants have been built and tested on either CPC464 or CPC6128 as appropria
 
 ## The 'Old School' 74 Series card
 
+
+<img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_512K_RAM_SN74_photo_v2.01.jpg" alt="74 Series Board Photograph" width=720>
+
 This board uses only standard 74 Series logic ICs and a single SRAM chip. There are no devices which need programming and all parts are in through-hole packages to make for board which is easily assembled even by a beginner.
 
 This card supports all 6128, 464 Plus and 6128 Plus machines but is _not_ suitable for the older 464 and 664 computers. 
 
-The card is available directly from me - pm me via the [CPC Wiki Forum](http://www.cpcwiki.eu/forum) - or directly from SeeedStudio via their [Seeed Gallery](https://www.seeedstudio.com/gallery-index.html) pages. Alternatively all Eagle .brd files and zipped archives of Gerbers are available in this repository's [Eagle Releases Directory](https://github.com/revaldinho/cpc_ram_expansion/blob/master/eagle_releases) directory for you to have PCBs made wherever you choose.
+The bare PCB is available directly from me - pm me via the [CPC Wiki Forum](http://www.cpcwiki.eu/forum) - or directly from SeeedStudio via their [Seeed Gallery](https://www.seeedstudio.com/gallery-index.html) pages. Alternatively all Eagle .brd files and zipped archives of Gerbers are available in this repository's [Eagle Releases Directory](https://github.com/revaldinho/cpc_ram_expansion/blob/master/eagle_releases) directory for you to have PCBs made wherever you choose.
 
 The card has a [Mother MX4](http://www.cpcwiki.eu/forum/amstrad-cpc-hardware/mother-x4-board/) standard box connector rather than an edge connector. So to use the board you will need a Mother X4 or compatible expansion card. One possibility is to use my own [CPC 3 slot expansion backplane](https://github.com/revaldinho/cpc_ram_expansion/blob/master/cpc_backplane/README.md): again it's easily assembled and the PCBs are available directly from me or via [Seeed's Gallery](https://www.seeedstudio.com/gallery-index.html). Other options are [CPCCONMX4](https://oshpark.com/shared_projects/3yA33GYO) - a single slot card which plugs directly into the CPC edge connector - or [LambdaMikel's Expansion](http://www.cpcwiki.eu/forum/amstrad-cpc-hardware/motherx4-alternative-for-cpc-464-users) - a 4 slot version which replicates the edge connector.
 
@@ -94,9 +97,13 @@ The following is a complete bill of materials for all other components from the 
 |       |         |              |                                 |                      |Total     |11.33         |
 
 
-Component IDs
+### Component Placement
 
-All component IDs are marked on the PCB. The ICs placements are also listed below
+Refer to the photograph above to see the the final board build. All components are fitted to the top side of the PCB as shown in the photograph and in the Eagle PCB image below. ICs should preferably be mounted in sockets. Take care to align all ICs in the correct orientation. 
+
+<img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_512K_RAM_SN74_placement_v2.01.png" alt="&$ Series Board Component Placement">
+
+The ICs assignments are listed below
 
 | IC identifier | Component | Function |  
 | ------------- | --------- | -------- |
