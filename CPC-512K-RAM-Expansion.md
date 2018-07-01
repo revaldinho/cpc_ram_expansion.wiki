@@ -74,7 +74,7 @@ To build the RAM card you will need only the most basic of equipment
 
 ## Bill of Materials
 
-PCBs are available directly from me - pm me via the [CPC Wiki Forum](http://www.cpcwiki.eu/forum) - or from SeeedStudio via their [Seeed Gallery](https://www.seeedstudio.com/gallery-index.html) pages. 
+PCBs are available from [SeeedStudio](https://www.seeedstudio.io/Amstrad-CPC6128-512K-RAM-Expansion-Card-g-1136535) pages. 
 
 The following is a complete bill of materials for all other components from the supplier DigiKey in the UK, all prices in GBP.
 
