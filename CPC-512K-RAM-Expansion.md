@@ -78,7 +78,6 @@ PCBs are available directly from me - pm me via the [CPC Wiki Forum](http://www.
 
 The following is a complete bill of materials for all other components from the supplier DigiKey in the UK, all prices in GBP.
 
-
 |Index	|Quantity |Part Number	 |Description	                   |Customer Reference	  |Unit Price|Extended Price|
 |-------|---------|--------------|---------------------------------|----------------------|----------|--------------|
 |1	|1	  |1450-1027-ND	 |IC SRAM 4M PARALLEL 32DIP	   |512K x 8 SRAM	  |3.6	     |3.6           |
@@ -96,6 +95,7 @@ The following is a complete bill of materials for all other components from the 
 |13	|7	  |BC1154CT-ND	 |CAP CER 0.1UF 25V Y5V RADIAL	   |Decoupling Caps	  |0.19	     |1.33          |
 |       |         |              |                                 |                      |Total     |11.33         |
 
+This [link](http://www.digikey.co.uk/short/jb4m7r) will create a complete shopping basket including all of the above components on DigiKey UK.
 
 ### Component Placement
 
