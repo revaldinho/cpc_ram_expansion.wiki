@@ -10,8 +10,7 @@ All variants have been built and tested on either CPC464 or CPC6128 as appropria
 
 ## The 'Old School' 74 Series card
 
-
-<img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_512K_RAM_SN74_photo_v2.01.jpg" alt="74 Series Board Photograph" width=720>
+<img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_512K_RAM_SN74_photo_v2.01.jpg" alt="74 Series Board Photograph" width=800>  
 
 This board uses only standard 74 Series logic ICs and a single SRAM chip. There are no devices which need programming and all parts are in through-hole packages to make for board which is easily assembled even by a beginner.
 
@@ -101,7 +100,9 @@ The following is a complete bill of materials for all other components from the 
 
 Refer to the photograph above to see the the final board build. All components are fitted to the top side of the PCB as shown in the photograph and in the Eagle PCB image below. ICs should preferably be mounted in sockets. Take care to align all ICs in the correct orientation. 
 
-<img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_512K_RAM_SN74_placement_v2.01.png" alt="&$ Series Board Component Placement">
+<img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_512K_RAM_SN74_placement_v2.01.png" alt="74 Series Board Component Placement" width=800>
+
+Note that the connector on the bottom edge should be a right-angled type (as listed in the BOM) to be able to plug into any of the backplane solutions.
 
 The ICs assignments are listed below
 
@@ -161,7 +162,5 @@ All in all then a mixed result. Having the Silicon Disk in AMSDOS and particular
 <img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/protoboard.jpg" alt="Assembled V1.00 Prototype" width="640">
 <img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_512K_RAM_Eagle_top_v1.00.png" alt="V1.00 PCB Image from Eagle" width="640">
 <img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_512K_RAM_top_v1.00.png" alt="V1.00 PCB Image" width="640">
-<img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_512K_RAM_Eagle_top_v1.01.png" alt="V1.01 PCB Image from Eagle" width="640">
-<img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_512K_RAM_top_v1.01.png" alt="V1.01 PCB Image" width="640">
 <img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_512K_RAM_SN74_Eagle_top_v2.01.png" alt="V2.01 PCB Image from Eagle" width="800">
 <img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_512K_RAM_SN74_top_v2.01.png" alt="V2.01 PCB Image" width="800">
