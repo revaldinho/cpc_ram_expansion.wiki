@@ -94,6 +94,22 @@ The following is a complete bill of materials for all other components from the 
 |       |         |              |                                 |                      |Total     |11.33         |
 
 
+Component IDs
+
+All component IDs are marked on the PCB. The ICs placements are also listed below
+
+| IC identifier | Component | Function |  
+| ------------- | --------- | -------- |
+| U0 | 74HCT32 | Quad 2 input OR |
+| U1 | 74HCT02 | Quad 2 input NOR |
+| U2 | 74HCT10 | Triple 3 input NAND |
+| U3 | 74HCT00 | Quad 2 input NAND | 
+| U4 | 74HCT00 | Quad 2 input NAND |
+| U5 | 74HCT00 | Quad 2 input NAND | 
+| U6 | 74HCT75 | Dual D-type Latch Pairs | 
+| U7 | 74HCT174 | Hex D-type D-FF |
+| SRAM | AS6C4008-55PCN | 512K x 8 SRAM |
+ 
 ## The CPC464 RAM Expansion Card
 
 A third variant of the card provides some support for the CPC464. This is basically the same CPLD based card used to prototype the CPC6128 version but with a different CPLD firmware.
