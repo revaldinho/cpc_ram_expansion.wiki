@@ -1,10 +1,11 @@
 # Amstrad CPC 512K RAM Expansion Card
 
-This is a small project which contains three different implementations of a DK'Tronics compatible 512K Byte RAM expansion card for the Amstrad CPC computers.
+This is a small project which contains three different implementations of a DK'Tronics compatible 512K Byte RAM expansion card for the Amstrad CPC computers using two boards:
 
-  1. A 74 Series based 'Old School' card intended for DIYers for the 6128 and Plus machines
-  2. An XC9572/36 CPLD based version of 1 (the original prototype), also for the 6128 and Plus machines
-  3. A slightly modified version of 2. with more limited compatibility but supporting the older 464 and 664 machines
+  1. A Xilinx XC9572/36 CPLD based board, and 
+  2. A 74 Series based 'Old School' card intended for DIYers for the 6128 and Plus machines
+
+The CPLD based board was the original prototype used to debug the logic for the expansion card. The re-programmability of the CPLD allows this card, with different firmware, to support the 6128/Plus machines and the older 464/664 machines although with some limitations on functionality. See later for more detail on the CPLD cards.
 
 All variants have been built and tested on either CPC464 or CPC6128 as appropriate.
 
