@@ -20,3 +20,9 @@ Additionally there are several projects in varying stages of development
 * [CPC to Teensy3.5 Microcontroller specifically for use as a software ROM box](https://github.com/revaldinho/cpc_ram_expansion/blob/master/t35_cpld_mfc/README.md )        
 
 All programs and data files in this project are made available under the terms of the [GNU General Public License v3](https://github.com/revaldinho/cpc_ram_expansion/blob/master/LICENSE).
+
+## Gallery
+![Family Photo](https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_Exp_card_family_photo%201.jpg)
+*Family Photo showing Expansion backplane, Fourrom and Sixrom cards and the Old School 74 Series RAM Expansion*
+![Family Photos](https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_Exp_card_family_photo%202.jpg)
+![Family Photos](https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_Exp_card_family_photo%203.jpg)
