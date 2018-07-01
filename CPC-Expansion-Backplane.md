@@ -10,6 +10,17 @@ The backplane needs a ribbon cable to connect to either the edge connector of a 
 
 The PCB is available directly from me - pm me via the [CPC Wiki Forum](http://www.cpcwiki.eu/forum) - or directly from SeeedStudio via the [Seeed Gallery](https://www.seeedstudio.io/-g-1136534). Alternatively all Eagle .brd files and zipped archives of Gerbers are available in this repository's [Eagle Releases Directory](https://github.com/revaldinho/cpc_ram_expansion/blob/master/eagle_releases) directory for you to have PCBs made wherever you choose.
 
+## Bill of Materials
+
+A complete Bill of Materials (BOM) is available on [DigiKey (UK)](http://www.digikey.co.uk/short/jb4mcq). You may of course source your parts anywhere but this is the reference BOM. Note that the DigiKey BOM includes a 50W edge connector, cable and IDC connector. If you have one of the Plus machines you will need to swap the 50W edge connector for a suitable Centronics-type connector.
+
+## Component Placement
+
+All components are placed on the top side of the board. Note the positions of the polarising keys on all sockets/plugs to be compatible with MX4 cards.
+
+<img src=https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_BACKPLANE_placement.png width=800>
+
+
 ## Gallery
 
 <img src=https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_BACKPLANE_photo.jpg width=800>
