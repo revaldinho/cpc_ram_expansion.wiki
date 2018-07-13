@@ -57,7 +57,8 @@ Both the 'Old School' card and the CPLD based prototype have been tested on an A
   * DK'Tronics Sillicon Disk (in AMSDOS and CP/M)
   * CP/M+, CP/M 2.2
   * Batman Forever Demo
-  * 128K games including Gryzor, Hard Drivin', ChaseHQ and Robocop
+  * 128K games including Gryzor, Hard Drivin', ChaseHQ and Robocop, Prehistorik 2, Zapt'balls
+  * FutureOS desktop runs and reports all memory correctly via OS-Infos utility.
   * Board test programs written in BASIC and BCPL included in the cpc/ subdirectory of this project
 
 For testing two 74 Series cards were assembled, one using all 74HCT family components and the other a mix of mainly AHCT and some HCT parts. These are low power CMOS parts but with input stages optimized to work with the TTL levels of the bipolar 74LS logic in the Amstrad. The AHCT parts are faster than HCT, but there's no noticeable benefit in this case. 
