@@ -37,7 +37,7 @@ DIP switches 7-8 select the ROM numbers to be assigned to each socket as follows
   DIP8 | DIP7 | SKT01 | SKT23 | SKT45 | Comment
   ----- | ---- | ----- | ----- | ----- | ---------
   OFF  | OFF  | Lower ROM, ROM 0 [BASIC] | ROM 1, ROM 2 | ROM 3, ROM 4 | Lower ROM and BASIC replacement and first ROM bank
-  OFF  | ON   | Lower ROM, ROM 1 | ROM 10, ROM 11 | ROM 12, ROM 13 | FutureOS ROM configuration with optional FOS Boot ROM in Lower ROM position
+  OFF  | ON   | Lower ROM, ROM 0 | ROM 10, ROM 11 | ROM 12, ROM 13 | FutureOS ROM configuration with optional FOS Boot ROM in Lower ROM position (or Lower ROM/BASIC replacement)
   ON   | OFF  | ROM 1, ROM 2 | ROM 3, ROM 4 | ROM 5, ROM 6 | ROMs 1-6 in first ROM bank, no lower ROM or Firmware replacement
   ON   | ON   | ROM 8, ROM 9 | ROM 10, ROM 11 | ROM 12, ROM 13 | ROMs 8-13 in second ROM bank, still FOS compatible
 
