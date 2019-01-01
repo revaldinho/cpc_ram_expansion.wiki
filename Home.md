@@ -7,7 +7,7 @@ In fact there are several mini-projects in here:
   * [CPC 512K RAM Expansion Card](https://github.com/revaldinho/cpc_ram_expansion/wiki/CPC-512K-RAM-Expansion)
   * [CPC 4 ROM Expansion Card](https://github.com/revaldinho/cpc_ram_expansion/wiki/CPC-Fourrom-Card)
   * [CPC 6 ROM Expansion Card](https://github.com/revaldinho/cpc_ram_expansion/wiki/CPC-Sixrom-Card)
-  * [CPC 3 slot expansion backplane](https://github.com/revaldinho/cpc_ram_expansion/blob/master/cpc_backplane/README.md "CPC 3 slot expansion backplane")
+  * [CPC Expansion backplane](https://github.com/revaldinho/cpc_ram_expansion/blob/master/cpc_backplane/README.md "CPC Expansion backplane")
 
 All of the above projects have been built and tested.
 
