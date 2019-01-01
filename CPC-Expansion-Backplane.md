@@ -17,7 +17,12 @@ The PCB is available from SeeedStudio via the [Seeed Gallery](https://www.seeeds
 
 ## Bill of Materials
 
-A complete Bill of Materials (BOM) for the three slot version is available on [DigiKey (UK)](http://www.digikey.co.uk/short/jb5jm2). You may of course source your parts anywhere but this is the reference BOM. Note that the DigiKey BOM includes a 50W edge connector, cable and IDC connector. If you have one of the Plus machines you will need to swap the 50W edge connector for a suitable Centronics-type connector.
+A complete Bill of Materials (BOM) is available at DigiKey (UK):
+
+* [V1.00 BOM](http://www.digikey.co.uk/short/jb5jm2). 
+* [V1.10 BOM](https://www.digikey.co.uk/short/pc08zf).
+
+You may of course source your parts anywhere but this is the reference BOM. Note that the DigiKey BOM includes a 50W edge connector, cable and IDC connector. If you have one of the Plus machines you will need to swap the 50W edge connector for a suitable Centronics-type connector.
 
 ## Component Placement
 
