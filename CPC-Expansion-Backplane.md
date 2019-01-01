@@ -13,7 +13,9 @@ The backplane needs a ribbon cable to connect to either the edge connector of a 
 
 ## Building the CPC Expansion Card
 
-The PCB is available from SeeedStudio via the [Seeed Gallery](https://www.seeedstudio.io/-g-1136534). Alternatively all Eagle .brd files and zipped archives of Gerbers are available in this repository's [ Releases Directory](https://github.com/revaldinho/cpc_ram_expansion/blob/master/cpc_backplane/releases) directory for you to have PCBs made wherever you choose.
+PCBs are available from SeeedStudio via the [Seeed Gallery](https://www.seeedstudio.com/gallery-user.html?id=292951&user=richarde). 
+
+Alternatively all Eagle .brd files and zipped archives of Gerbers are available in this repository's [ Releases Directory](https://github.com/revaldinho/cpc_ram_expansion/blob/master/cpc_backplane/releases) directory for you to have PCBs made wherever you choose.
 
 ## Bill of Materials
 
