@@ -2,8 +2,8 @@
 
 This is a small project which contains two different implementations of a DK'Tronics compatible 512K Byte RAM expansion card for the Amstrad CPC computers:
 
-  1. A Xilinx XC9572/36 CPLD based board compatible with all CPC machines 
-  2. A 74 Series based 'Old School' card intended for DIYers for the 6128 and Plus machines
+  1. A 74 Series based 'Old School' card intended for DIYers for the 6128 and Plus machines
+  2. A Xilinx XC9572/36 CPLD based board compatible with all CPC machines 
 
 Both cards have been built and tested thoroughly with a number of different CPC computers, motherboard types, gate array versions, CPU versions and CRTC types.
 
@@ -118,51 +118,21 @@ The ICs assignments are listed below
 | U7 | 74HCT174 | Hex D-type D-FF |
 | SRAM | AS6C4008-55PCN | 512K x 8 SRAM |
  
-## The CPC464 RAM Expansion Card
+## The 'Universal' CPC464/664/6128 RAM Expansion Card
 
+The universal card provides a full 512K RAM expansion for all Amstrad CPC Computers.
 
+Operation with the 6128 is exactly the same, as described above with the Old School Card.
 
-A third variant of the card provides some support for the CPC464. This is basically the same CPLD based card used to prototype the CPC6128 version but with a different CPLD firmware.
+For 464/664 computers, the universal card has to backdrive the electrical signals (as the DK'Tronics cards did) in order to write protect CPC RAM when writing to the expansion RAM. In this way full DK'Tronics compatibility is achieved.
 
-The issues affecting the 464 and 664 are described above in the compatiblity section. It's not possible to work around the remapping of internal CPC RAM from block 2 to block 4 (video memory) without some motherboard modifications or backdriving signals against the Z80 CPU. So with this limitation in mind the 464 expansion can't support all modes perfectly.
+The unique feature of this card compared with all other CPC464/664 cards is that is it able to mimic the CPC6128's video mode 'C3' operation. No other card, including the original DK'Tronics cards, are able to do this. This allows CPC464/664's expanded with this universal card to be able to run FutureOS and other software which depend on this mode - something which was previously possible only with actual 6128s.
 
-The other issue affecting these older machines is that the internal RAM isn't write protected when external RAM is accessed. The 'RAMDIS' only controls the output enables of the internal RAM.
+Full documentation for this card is included in the [release notes for the CPLD firmware.](https://github.com/revaldinho/cpc_ram_expansion/blob/master/cpc_ram_expansion/releases/rc-5-elephant/CPC_Universal_512K_Ram_Expansion_RC-5-Elephant_Release_Notes.pdf).
 
-The CPC464 version of the card uses one 64K Bank of the expansion to provide a 'shadow' memory which all but replaces the CPC's internal memory.  Whenever internal RAM is written, the corresponding byte in the shadow area is written too. All memory read which would normally be from internal RAM are taken from the shadow RAM. So, normally corresponding internal memory and shadow memory locations will hold the same values. The difference comes when external RAM is accessed. When an external bank is accessed, the shadow memory contents are write protected while the actual internal memory becomes corrupt. Since all reads are now taken from the shadow RAM it doesn't usually matter that internal RAM has been altered. 
-
-This scheme works well, providing a perfect implementation of the RAM banking schemes 4-7.
-
-What works less well are the schemes 1-3. In these modes any writes to the external RAM banks in block 3 (0xC000-0xFFFF) overlay the internal screen memory. So, although it doesn't usually matter than internal RAM is corrupted now by external memory writes thanks to the shadow memory, in this case corruption can produce artifacts on screen. 
-
-Note that in mode 3 the shadow memory does perform the expected remapping from block 1 to block 3.
-
-So, a perfect implementation of modes 4-7 and imperfections in modes 1-3. How does this work in practice?
-
-The following programs/features work perfectly
-
-  * DK'Tronics silicon disk (in AMSDOS and CP/M 2.2)
-  * DK'Tronics bank switching software
-  * Robocop and ChaseHQ both run perfectly with digitized speech (normally a 6128 only feature)
-  * A 6128 only version of Gryzor runs with music playing
-  * Masterfile 128
-  
-These next few programs run, but with varying amounts of 'snow' on screen
-
-  * CPM Plus (needing to use the DK'Tronics |Emulate RSX to get started)
-  * CPM 2.2 with expanded TPA
-  * Hard Drivin' detects the expanded memory, loads the 128K version and play music during the game but exhibits a small amount of snow.
-  
-The following programs don't run at all
-
-  * Double Dragon produces garbage on screen and is unresponsive/crashed
-
-All in all then a mixed result. Having the Silicon Disk in AMSDOS and particularly CP/M 2.2 though is possibly worth building the board for some.
 
 
 ## Images
 
-<img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/protoboard.jpg" alt="Assembled V1.00 Prototype" width="640">
-<img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_512K_RAM_Eagle_top_v1.00.png" alt="V1.00 PCB Image from Eagle" width="640">
-<img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_512K_RAM_top_v1.00.png" alt="V1.00 PCB Image" width="640">
 <img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_512K_RAM_SN74_Eagle_top_v2.01.png" alt="V2.01 PCB Image from Eagle" width="800">
 <img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_512K_RAM_SN74_top_v2.01.png" alt="V2.01 PCB Image" width="800">
