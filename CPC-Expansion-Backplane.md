@@ -43,7 +43,9 @@ All components are placed on the top side of the board. Note the positions of th
 
 <img src=https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_BACKPLANE_v1.10_placement.png width=800>
 
+## License
 
+All programs and data files in this project are made available under the terms of the [GNU General Public License v3](https://github.com/revaldinho/cpc_ram_expansion/blob/master/LICENSE).
 
 
 
