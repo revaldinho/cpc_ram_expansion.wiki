@@ -110,6 +110,7 @@ The ICs assignments are listed below
 | U7 | 74HCT174 | Hex D-type D-FF |
 | SRAM | AS6C4008-55PCN | 512K x 8 SRAM |
  
+All programs and data files in this project are made available under the terms of the [GNU General Public License v3](https://github.com/revaldinho/cpc_ram_expansion/blob/master/LICENSE).
 ## Images
 
 <img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_512K_RAM_SN74_Eagle_top_v2.01.png" alt="V2.01 PCB Image from Eagle" width="800">
