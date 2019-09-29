@@ -1,5 +1,3 @@
-# The 'Old School' 74 Series card
-
 <img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_512K_RAM_SN74_photo_v2.01.jpg" alt="74 Series Board Photograph" width=800> 
 
 This is a 512KByte RAM card suitable for Amstrad CPC6128 and Plus computers.
