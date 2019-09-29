@@ -1,4 +1,4 @@
-# Summary
+<img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_FOURROM_photo.jpg" alt="Assembled Fourrom card" width="640">
 
 This project is a CPLD-based ROM expansion board. Although only 2 sockets are provided each can be filled with a 'double size' EEPROM to provide the equivalent of 4 classic 16KByte Amstrad ROMs.
 
@@ -64,6 +64,5 @@ The 27256 EPROM needs to have the MSB of the address on pin 27, but the 28C256 u
 Unfortunately the PLCC44 packaged parts for the XC9536 or XC9572 CPLDs are now obsolete. However they are still available from various sellers, including UTSource.com. In particular the XC9536 can still be had for around 3GBP in 2018 and that part is easily large enough to accommodate the logic for either the cpc_sixrom or cpc_fourrom boards.
 
 ## Gallery
-<img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_FOURROM_photo.jpg" alt="Assembled Fourrom card" width="640">
 <img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_FOURROM_Eagle_V1.00.png" alt="Eagle Board Layout" width="640">
 <img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_FOURROM_top_V1.00.png" alt="OSHPark Board Image" width="640">
