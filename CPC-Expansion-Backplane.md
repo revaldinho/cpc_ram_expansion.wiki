@@ -1,10 +1,11 @@
-# CPC Expansion Backplane
+<img src=https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_BACKPLANE_photo.jpg width=800>
 
-This project is an expansion backplane for the Amstrad CPC computers.
+
+This is an expansion backplane for the Amstrad CPC computers.
 
 There are two versions of the backplane:
 
-* V1.00 provides 3 Mother MX4 compatible box connectors
+* V1.00 provides 3 Mother MX4 compatible box connectors (show above)
 * V1.10 provides 4 Mother MX4 compatible box connectors and a pass-through connector
 
 The expansion slots on both cards are fully compatible with modern Amstrad CPC Peripherals such as [Duke's M4 Card](http://www.spinpoint.org/2016/05/06/m4-board-retrofun-8-bit-amstrad-cpc-wifi/), the [X-MEM RAM/ROM board](https://www.octoate.de/wp/2014/04/28/x-mem-a-new-memory-expansion/) and of course the RAM, ROM and Z80Tube expansions all described in the GitHub repositories here.
@@ -42,8 +43,7 @@ All components are placed on the top side of the board. Note the positions of th
 
 <img src=https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_BACKPLANE_v1.10_placement.png width=800>
 
-## Gallery
 
-<img src=https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_BACKPLANE_photo.jpg width=800>
 
-Built V1.00 3 Slot Board
+
+
