@@ -1,5 +1,7 @@
 # The 'Universal' CPC464/664/6128 RAM Expansion Card
 
+<img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_UNIVERSAL_RAM512K.jpg" alt="Universal RAM Card Photo" width=800> 
+
 The universal card provides a full 512K RAM expansion for all Amstrad CPC Computers.
 
 DIP switches are used to select three different main modes of operation
