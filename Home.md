@@ -4,10 +4,11 @@ The main event in this GitHub project is a 512K RAM Expansion card for the Amstr
 
 In fact there are several mini-projects in here:
 
-  * [CPC 512K RAM Expansion Card](https://github.com/revaldinho/cpc_ram_expansion/wiki/CPC-512K-RAM-Expansion)
+  * [Old School CPC 512K RAM Expansion Card](https://github.com/revaldinho/cpc_ram_expansion/wiki/'Old-School'-CPC6128-512K-RAM-Expansion-Card) for CPC6128 and Plus computers
+  * [Universal 512KByte RAM Expansion Card](https://github.com/revaldinho/cpc_ram_expansion/wiki/Universal-Amstrad-CPC-512KByte-RAM-Card) for all CPC computers, with unique Amstrad C3 mode operation on 464/664
   * [CPC 4 ROM Expansion Card](https://github.com/revaldinho/cpc_ram_expansion/wiki/CPC-Fourrom-Card)
   * [CPC 6 ROM Expansion Card](https://github.com/revaldinho/cpc_ram_expansion/wiki/CPC-Sixrom-Card)
-  * [CPC Expansion backplane](https://github.com/revaldinho/cpc_ram_expansion/blob/master/cpc_backplane/README.md "CPC Expansion backplane")
+  * [CPC Expansion backplanes](https://github.com/revaldinho/cpc_ram_expansion/blob/master/cpc_backplane/README.md "CPC Expansion backplane")- 3 slot and 4 slot with pass through expansion boards.
 
 All of the above projects have been built and tested.
 
