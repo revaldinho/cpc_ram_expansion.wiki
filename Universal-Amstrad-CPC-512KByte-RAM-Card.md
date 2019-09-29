@@ -42,4 +42,6 @@ Note that bank 0 would normally select the single 64K expansion bank already in 
 
 In the special case '**' marked in column '011' internal memory at 0x4000-0x7FFF is remapped to 0xC000-0xFFFF. This is handled internally in the CPC6128 and plus machines. The 464 and 664 don't perform this remapping. Further, the 464 and 664 do not write protect internal RAM when external memory is accessed. On the original DK-Tronics expansions these two issues were handled by backdriving the A15 and MREQ* signals on the bus, overdriving the values from the Z80 CPU in an electrical conflict. This card achieves the same effect by overdriving the A15 and RD* signals (RD* is interpreted as 'write not read' by the CPC's gate array chip). In this was full DK'Tronics compatibility is provided on all models of Amstrad Computer including the CPC464 and 664.
 
+## License
 
+All programs and data files in this project are made available under the terms of the [GNU General Public License v3](https://github.com/revaldinho/cpc_ram_expansion/blob/master/LICENSE).
