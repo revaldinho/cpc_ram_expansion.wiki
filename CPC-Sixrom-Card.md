@@ -41,6 +41,10 @@ DIP switches 7-8 select the ROM numbers to be assigned to each socket as follows
   ON   | OFF  | ROM 1, ROM 2 | ROM 3, ROM 4 | ROM 5, ROM 6 | ROMs 1-6 in first ROM bank, no lower ROM or Firmware replacement
   ON   | ON   | ROM 8, ROM 9 | ROM 10, ROM 11 | ROM 12, ROM 13 | ROMs 8-13 in second ROM bank, still FOS compatible
 
+## License
+
+All programs and data files in this project are made available under the terms of the [GNU General Public License v3](https://github.com/revaldinho/cpc_ram_expansion/blob/master/LICENSE).
+
 ## Gallery
 
 
