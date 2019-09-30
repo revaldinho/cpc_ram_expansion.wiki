@@ -11,7 +11,7 @@ Each ROM socket can take
   * a 2764 8K EPROM
   * a 27128 16K EPROM (the classic AMSTRAD ROM size)
   * a 28C256 32K EEPROM
-  * a 27256 32K EEPROM
+  * a 27256 32K EPROM
 
 The standard CPLD firmware is optimized for use with 28C256 EEPROMs. Each of these can hold two classic ROMs which are mapped into the upper and lower address ranges for the socket and can be enabled or disabled individually.
 
