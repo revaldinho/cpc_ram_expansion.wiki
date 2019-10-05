@@ -13,7 +13,7 @@ For 464/664 computers, this card provides full DK'Tronics compatibility in commo
 
 The unique feature of this card compared with all other CPC464/664 cards is that is it able to mimic the CPC6128's video mode 'C3' operation. No other card, including the original DK'Tronics cards, are able to do this. This allows CPC464/664's expanded with this universal card to be able to run FutureOS and other software which depend on this mode - something which was previously possible only with actual 6128s.
 
-Full documentation for this card is included in the [release notes for the CPLD firmware.](https://github.com/revaldinho/cpc_ram_expansion/blob/master/cpc_ram_expansion/releases/rc-5-elephant/CPC_Universal_512K_Ram_Expansion_RC-5-Elephant_Release_Notes.pdf).
+Full documentation for this card is included in the [release notes for the CPLD firmware.](https://github.com/revaldinho/cpc_ram_expansion/blob/master/cpc_ram_expansion/releases/rc-6-fighter/CPCUniversal512KRamExpansionRC6FighterRelNotes.pdf).
 
 ## DK'Tronics Compatibility
 
