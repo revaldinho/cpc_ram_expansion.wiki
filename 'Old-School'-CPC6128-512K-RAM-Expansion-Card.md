@@ -111,6 +111,25 @@ The ICs assignments are listed below
 | SRAM | AS6C4008-55PCN | 512K x 8 SRAM |
  
 All programs and data files in this project are made available under the terms of the [GNU General Public License v3](https://github.com/revaldinho/cpc_ram_expansion/blob/master/LICENSE).
+
+## V2.10 Card
+
+NB in the releases area there are PCB netlists and layouts for a v2.10 card version. This PCB was actually designed at the same time as the v2.01 and both were built up and tested. The key difference between them is that the v2.10 uses the internal Amstrad 6128 64K RAM expansion in preference to the first 64K of the 512K on the card. From a software point of view there is no difference between the cards, and in testing neither card showed any advantage over the other in terms of low voltage operation or reliability. The v2.01 card uses 1 fewer IC and so ultimately it is the v2.01 version which is recommended for all new builds. The v2.10 card data is just archived here.
+
+If you do have a v2.10 PCB then you can still build it up and use it. There are differences in the ICs required as shown in the table below.
+
+| IC Number | v2.01 | v2.10 |
+| --------- | ----- | ----- |
+| U0      | HCT32   | HCT10 |
+| U1      | HCT02   | HCT02 |
+| U2      | HCT10   | HCT27 |
+| U3      | HCT00   | HCT00 |
+| U4      | HCT00   | HCT00 |
+| U5      | HCT00   | HCT00 |
+| U6      | HCT75   | HCT75 |
+| U7      | HCT174  | HCT174 |
+| U8      |  -      | HCT04 |
+
 ## Images
 
 <img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_512K_RAM_SN74_Eagle_top_v2.01.png" alt="V2.01 PCB Image from Eagle" width="800">
