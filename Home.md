@@ -8,17 +8,11 @@ In fact there are several mini-projects in here:
   * [Universal 512KByte RAM Expansion Card](https://github.com/revaldinho/cpc_ram_expansion/wiki/Universal-Amstrad-CPC-512KByte-RAM-Card) for all CPC computers, with unique Amstrad C3 mode operation on 464/664
   * [CPC 4 ROM Expansion Card](https://github.com/revaldinho/cpc_ram_expansion/wiki/CPC-Fourrom-Card)
   * [CPC 6 ROM Expansion Card](https://github.com/revaldinho/cpc_ram_expansion/wiki/CPC-Sixrom-Card)
-  * [CPC Expansion backplanes](https://github.com/revaldinho/cpc_ram_expansion/blob/master/cpc_backplane/README.md "CPC Expansion backplane")- 3 slot and 4 slot with pass through expansion boards.
+  * [CPC Expansion backplanes](https://github.com/revaldinho/cpc_ram_expansion/blob/master/cpc_backplane/README.md "CPC Expansion backplane")- 3 slot and 4 slot expansion boards, with pass through IDC header or edge connectors.
 
 All of the above projects have been built and tested.
 
 Eagle PCB files and zipped archives suitable for getting boards made are included in the  [Eagle Releases](https://github.com/revaldinho/cpc_ram_expansion/blob/master/eagle_releases) subdirectory.
-
-Additionally there are several projects in varying stages of development
-
-* [CPC GPIO Card intended for interfacing to RaspberryPi and 6502 peripherals](https://github.com/revaldinho/cpc_ram_expansion/blob/master/cpc_6502/README.md )
-* [CPC to Teensy3.5 Microcontroller Card for general use](https://github.com/revaldinho/cpc_ram_expansion/blob/master/t35_cpld_mfc/README.md )
-* [CPC to Teensy3.5 Microcontroller specifically for use as a software ROM box](https://github.com/revaldinho/cpc_ram_expansion/blob/master/t35_cpld_mfc/README.md )        
 
 All programs and data files in this project are made available under the terms of the [GNU General Public License v3](https://github.com/revaldinho/cpc_ram_expansion/blob/master/LICENSE).
 
