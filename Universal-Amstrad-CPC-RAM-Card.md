@@ -1,4 +1,6 @@
-<img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_UNIVERSAL_RAM512K.jpg" alt="Universal RAM Card Photo" width=800> 
+<img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_UNIVERSAL_RAM512K.jpg" alt="Universal 512K RAM Card Photo" width=450> 
+
+<img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_1MB_RAM.jpg" alt="1 MB Universal RAM Card Photo" width=450> 
 
 The Universal Amstrad CPC RAM Card is available in two versions, providing either a 512KByte RAM expansion or a full 1MByte. The card is suitable for all Amstrad CPC computers, and when used on an older CPC464 or 664 is able to provide full 6128 compatibility as well as the more usual DK'Tronics mode of operation.
 
