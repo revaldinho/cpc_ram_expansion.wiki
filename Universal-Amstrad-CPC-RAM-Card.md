@@ -6,9 +6,6 @@ DIP switches are used to select three different main modes of operation
 - 6128 and plus machines
 - 464/664 DK'Tronics compatible mode
 - 464/664 Amstrad C3 (FutureOS) compatible mode
-
-In 6128 mode the cards behave the same as the Old School Card. For 6128 users I recommend the Old School card instead because that requires much less power and is more tolerant of voltage drop on dirty edge connectors than this (and other) CPLD based cards.
-
 For 464/664 computers, these cards provides full DK'Tronics compatibility in common with other expansions. To achieve this, the universal cards have to backdrive the electrical signals (as the DK'Tronics cards did) in order to write protect CPC RAM when writing to the expansion RAM. 
 
 The unique feature of these card compared with all other CPC464/664 cards is that is they are able to mimic the CPC6128's video mode 'C3' operation. No other card, including the original DK'Tronics cards, are able to do this. This allows CPC464/664's expanded with these universal cards to be able to run FutureOS and other software which depend on this mode - something which was previously possible only with actual 6128s.
