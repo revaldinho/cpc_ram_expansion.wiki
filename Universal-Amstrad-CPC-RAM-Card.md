@@ -20,6 +20,12 @@ A more comprehensive [User Manual and Technical Documentation](https://github.co
 
 The boards are fully compatible with the DK'Tronics/Amstrad bank switching schemes described in the [DK'Tronics Peripheral Technical Manual](http://www.cpcwiki.eu/imgs/8/83/DK%27Tronics_Peripheral_-_Technical_Manual_%28Edition_1%29.pdf).
 
+## Current Status
+
+The 512KB RAM Card has been available for some time, the firmware is fully tested and good for all applications as described in the release notes. 
+
+The 1MByte Card is new and firmware is currently going through beta testing.
+
 ## License
 
 All programs and data files in this project are made available under the terms of the [GNU General Public License v3](https://github.com/revaldinho/cpc_ram_expansion/blob/master/LICENSE).
