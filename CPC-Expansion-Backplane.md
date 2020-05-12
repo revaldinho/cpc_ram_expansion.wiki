@@ -6,6 +6,8 @@ This is a selection of expansion backplanes for the Amstrad CPC computers.
 * cpc_backplane V1.10 provides 4 Mother MX4 compatible box connectors and a pass-through connector
 * cpc_backplane_edge V1.00 provides 4 Mother MX4 compatible box connectors and an edge connector
 
+All three board designs have been built and fully tested.
+
 The two 4 slot cards are identical apart from the pass through connector being replaced by an reproduction of the Amstrad CPC edge connector. This is useful if you need to use any legacy edge connector peripherals as well as the newer MX4 slot types, and particularly for CPC464 users who may have a DDI-1 disk drive controller or DDI-3 USB interface.
 
 The expansion slots on all cards are fully compatible with modern Amstrad CPC Peripherals such as [Duke's M4 Card](http://www.spinpoint.org/2016/05/06/m4-board-retrofun-8-bit-amstrad-cpc-wifi/), the [X-MEM RAM/ROM board](https://www.octoate.de/wp/2014/04/28/x-mem-a-new-memory-expansion/) and of course the RAM, ROM and Z80Tube expansions all described in the GitHub repositories here.
