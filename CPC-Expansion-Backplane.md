@@ -47,7 +47,7 @@ All components are placed on the top side of the board. Note the positions of th
 ## Gallery
 
 <img src=https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/FourSlotExpansionBoard.jpg width=800>
-<img src=https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/cpc_backplane_edge.png width=800>
+<img src=https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/FourSlotEdgeExpansion.png width=800>
 
 ## License
 
