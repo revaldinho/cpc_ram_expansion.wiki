@@ -17,7 +17,7 @@ The standard CPLD firmware is optimized for use with 28C256 EEPROMs. Each of the
 
 When using a 2764 or 27128 the ROM selection switch (see below) should be set to select only the low ROM for that socket to avoid the ROM appearing twice in the Amstrad's address space.
 
-A 27256 EPROM can also hold two classic ROMs but, with the standard CPLD firmware, only half of the ROM can be used because these parts are not pin compatible with the preferred 28C256 EEPROM. So, with the standard firmware these parts can be used to hold one classic ROM which is usually programmed in both upper and lower halves of the IC. The DIP switches should be set then to enable only the upper half. 
+A 27256 EPROM can also hold two classic ROMs but, with the standard CPLD firmware, only half of the ROM can be used because these parts are not pin compatible with the preferred 28C256 EEPROM. So, these parts can be used to hold one classic ROM which is usually programmed in both upper and lower halves of the IC. The DIP switches should be set then to enable only the upper half. 
 
 # DIP Switch Selection
 
