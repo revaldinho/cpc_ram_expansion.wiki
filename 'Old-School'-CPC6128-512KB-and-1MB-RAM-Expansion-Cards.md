@@ -6,7 +6,7 @@ This project contains two RAM cards suitable for Amstrad CPC6128 and Plus comput
 
 Both boards use only standard 74 Series logic ICs and either one or two SRAM chips. There are no devices which need programming and all parts are in through-hole packages to make for a board which is easily assembled even by a beginner.
 
-This cards supports all 6128, 464 Plus and 6128 Plus machines but is _not_ suitable for the older 464 and 664 computers. For those machines please see my Universal RAM Cards.
+The cards support all 6128, 464 Plus and 6128 Plus machines but are _not_ suitable for the older 464 and 664 computers. For those machines please see my Universal RAM Cards.
 
 The bare PCBs are available from SeeedStudio via their [Seeed Gallery](https://www.seeedstudio.io/Amstrad-CPC6128-512K-RAM-Expansion-Card-g-1136535) pages. Alternatively all Eagle .brd files and zipped archives of Gerbers are available in this repository's [Eagle Releases Directory](https://github.com/revaldinho/cpc_ram_expansion/blob/master/eagle_releases) directory for you to have PCBs made wherever you choose.
 
@@ -47,7 +47,7 @@ Since cards larger than 512KBytes were not available back in the 80s, very littl
 
 ## Testing on the 6128
 
-The 'Old School' card has been tested on several Amstrad 6128s using various programs, including
+The 512KByte 'Old School' card has been tested on several Amstrad 6128s using various programs, including
 
   * Amstrad bank manager
   * DK'Tronics Bank manager
@@ -167,7 +167,7 @@ The following is a complete bill of materials for all other components from the 
 
 Refer to the photograph above to see the the final board build. All components are fitted to the top side of the PCB as shown in the photograph and in the Eagle PCB image below. ICs should preferably be mounted in sockets. Take care to align all ICs in the correct orientation. 
 
-<img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_512K_RAM_SN74_placement_v2.01.png" alt="1MByte 74 Series Board Component Placement" width=800>
+<img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_1MB_RAM_SN74_placement_v2.01.png" alt="1MByte 74 Series Board Component Placement" width=800>
 
 Note that the connector on the bottom edge should be a right-angled type (as listed in the BOM) to be able to plug into any of the backplane solutions.
 
