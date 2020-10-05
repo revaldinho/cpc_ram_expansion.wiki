@@ -167,7 +167,7 @@ The following is a complete bill of materials for all other components from the 
 
 Refer to the photograph above to see the the final board build. All components are fitted to the top side of the PCB as shown in the photograph and in the Eagle PCB image below. ICs should preferably be mounted in sockets. Take care to align all ICs in the correct orientation. 
 
-<img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_1MB_RAM_SN74_placement_v2.01.png" alt="1MByte 74 Series Board Component Placement" width=800>
+<img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_1MB_RAM_SN74_placement_v1.00.png" alt="1MByte 74 Series Board Component Placement" width=800>
 
 Note that the connector on the bottom edge should be a right-angled type (as listed in the BOM) to be able to plug into any of the backplane solutions.
 
