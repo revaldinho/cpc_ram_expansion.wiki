@@ -4,7 +4,7 @@ The main event in this GitHub project is a set of 512K and 1MByte RAM Expansion 
 
 In fact there are several mini-projects in here:
 
-  * [Old School CPC 512K RAM Expansion Card](https://github.com/revaldinho/cpc_ram_expansion/wiki/'Old-School'-CPC6128-512K-RAM-Expansion-Card) for CPC6128 and Plus computers
+  * [Old School CPC 512K & 1MB RAM Expansion Card](https://github.com/revaldinho/cpc_ram_expansion/wiki/'Old-School'-CPC6128-512K-RAM-Expansion-Card) for CPC6128 and Plus computers
   * [Universal RAM Expansion Cards](https://github.com/revaldinho/cpc_ram_expansion/wiki/Universal-Amstrad-CPC-RAM-Card) for all CPC computers, with unique Amstrad C3 mode operation on 464/664
   * [CPC 4 ROM Expansion Card](https://github.com/revaldinho/cpc_ram_expansion/wiki/CPC-Fourrom-Card)
   * [CPC 6 ROM Expansion Card](https://github.com/revaldinho/cpc_ram_expansion/wiki/CPC-Sixrom-Card)
