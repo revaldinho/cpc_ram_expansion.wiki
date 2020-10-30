@@ -1,4 +1,5 @@
-<img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_512K_RAM_SN74_photo_v2.01.jpg" alt="74 Series Board Photograph" width=800> 
+<img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_512K_RAM_SN74_photo_v2.01.jpg" alt="74 Series Board Photograph" width=450> 
+<img src="https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_1MB_RAM_SN74_photo.jpg" alt="74 Series 1MByte Board Photograph" width=500> 
 
 This project contains two RAM cards suitable for Amstrad CPC6128 and Plus computers:
 - a 512KByte card
