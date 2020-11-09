@@ -13,6 +13,7 @@ In fact there are several mini-projects in here now, divided into 3 categories:
 
  * [CPC 4 ROM Expansion Card](https://github.com/revaldinho/cpc_ram_expansion/wiki/CPC-Fourrom-Card)
  * [CPC 6 ROM Expansion Card](https://github.com/revaldinho/cpc_ram_expansion/wiki/CPC-Sixrom-Card)
+ * [CPC 8 ROM Expansion Card](https://github.com/revaldinho/cpc_ram_expansion/wiki/CPC-Eightrom-Card)
 
 3  Expansion Backplanes
 
