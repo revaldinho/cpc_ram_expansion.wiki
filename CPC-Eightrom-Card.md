@@ -48,9 +48,8 @@ The second set of 4 DIP switches (DIP B) controls the type of ROM in each socket
 
 Finally, slightly below DIP B is a three pin jumper to select the ROM bank to be used.
 
-With the jumper closed in the upper position, the ROMs will be assigned to the logical slots 8-15.
-
-With the jumper closed in the lower position, the ROMs will be assigned to the logical slots 0-7.
+  * With the jumper closed in the upper position, the ROMs will be assigned to the logical slots 8-15.
+  * With the jumper closed in the lower position, the ROMs will be assigned to the logical slots 0-7.
 
 Note that the CPC BASIC ROM occupies slot 0 on the motherboard, so this slot should normally be left open.
 
@@ -79,11 +78,11 @@ Below is a sample bill of materials with part numbers from Digi-Key.
   ---|---|---|---|---|---|---|---|---
   EEA-GA1E220H | Panasonic Electronic Components | P15803CT-ND | Board decoupling | CAP22UF | 1 | 0.18000 | £0.18 | CAP ALUM 22UF 20% 25V RADIAL
   30350-5002HB | 3M | 3M157291-ND | MX4 Connector | CONN1 | 1 | 0.85000 | £0.85 | CONN HEADER R/A 50POS 2.54MM
-  DILB14P-223TLF | Amphenol ICC (FCI) | 609-4712-ND | 14 pin socket | "U2 | 3 | 4 | 5" | 4 | 0.21000 | £0.84 | CONN IC DIP SOCKET 14POS TIN
+  DILB14P-223TLF | Amphenol ICC (FCI) | 609-4712-ND | 14 pin socket | U2,3,4,5 | 4 | 0.21000 | £0.84 | CONN IC DIP SOCKET 14POS TIN
   DILB16P-223TLF | Amphenol ICC (FCI) | 609-4713-ND | 16 pin socket | U1 | 1 | 0.23000 | £0.23 | CONN IC DIP SOCKET 16POS TIN
   DILB20P-223TLF | Amphenol ICC (FCI) | 609-4714-ND | 20 pin socket | U0 | 1 | 0.29000 | £0.29 | CONN IC DIP SOCKET 20POS TIN
   B32529C1104J289 | EPCOS - TDK Electronics | 495-2479-1-ND | decoupling caps | CAP100N_1-8 | 8 | 0.25000 | £2.00 | CAP FILM 0.1UF 5% 100VDC RADIAL
-  DILB28P-223TLF | Amphenol ICC (FCI) | 609-4715-ND | 32 Pin socket | "ROM01 | 23 | 45 | 67" | 4 | 0.34000 | £1.36 | CONN IC DIP SOCKET 28POS TIN
+  DILB28P-223TLF | Amphenol ICC (FCI) | 609-4715-ND | 32 Pin socket | ROM01,23,45,67 | 4 | 0.34000 | £1.36 | CONN IC DIP SOCKET 28POS TIN
   1N4148TR | ON Semiconductor | 1N4148FSCT-ND | Diode | D0 | 1 | 0.08000 | £0.08 | DIODE GEN PURP 100V 200MA DO35
   QPC02SXGN-RC | Sullins Connector Solutions | S9337-ND | Jumper header | Bank | 1 | 0.08000 | £0.08 | "CONN JUMPER SHORTING .100"" GOLD"
   PRPC040SAAN-RC | Sullins Connector Solutions | S1011EC-40-ND | PCB Pins | Bank | 1 | 0.51000 | £0.51 | CONN HEADER VERT 40POS 2.54MM
