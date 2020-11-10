@@ -68,7 +68,7 @@ All programs and data files in this project are made available under the terms o
 
 All components are placed on the top side of the board according to the picture below.
 
-<img src=https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_EIGHTROM_placement.png width=800>
+<img src=https://github.com/revaldinho/cpc_ram_expansion/blob/master/cpc_eightrom/releases/v1.00/cpc_eightrom_placement_annotated.png width=800>
 
 ## Bill of Materials
 
