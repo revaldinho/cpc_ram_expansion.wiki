@@ -4,6 +4,11 @@ Although only 4 sockets are provided each can be filled with a 'double size' ROM
 
 The board will co-exist with other ROM cards and uses DIP switches to enable or disable ROMs individually and to select how the ROMs on the card will be numbered to avoid clashes with other cards.
 
+# Status
+
+**This board is still a prototype - currently waiting for PCBs to assemble and test.**
+
+
 # ROM Sockets
 
 Each ROM socket can take 
