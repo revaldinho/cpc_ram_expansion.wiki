@@ -2,9 +2,9 @@
 
 This is a selection of expansion backplanes for the Amstrad CPC computers.
 
-* cpc_backplane V1.00 provides 3 Mother MX4 compatible box connectors (shown above)
+* cpc_backplane V1.00 provides 3 Mother MX4 compatible box connectors 
 * cpc_backplane V1.10 provides 4 Mother MX4 compatible box connectors and a pass-through connector
-* cpc_backplane_edge V1.00 provides 4 Mother MX4 compatible box connectors and an edge connector
+* cpc_backplane_edge V1.00 provides 4 Mother MX4 compatible box connectors and an edge connector (shown above)
 
 All three board designs have been built and fully tested.
 
