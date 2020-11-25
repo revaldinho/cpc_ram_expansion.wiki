@@ -42,7 +42,7 @@ When using a 2764 or 27128 on any socket, the ROM selection switch (see below) c
 
 The second set of 4 DIP switches (DIP B) controls the type of ROM in each socket
 
-  DIP Switch  | OFF  | ON  | Socket   
+  DIP Switch  | Closed  | Open  | Socket   
   ---|-----------|------|----------
    1  |  EPROM | EEPROM | Skt01
    2  |  EPROM | EEPROM | Skt23
