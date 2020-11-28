@@ -6,7 +6,7 @@ The board will co-exist with other ROM cards and uses DIP switches to enable or 
 
 # Status
 
-**This board is still a prototype - currently waiting for PCBs to assemble and test.**
+** This board is still a prototype - currently waiting for V1.01 PCBs to assemble and test.**
 
 
 # ROM Sockets
@@ -99,5 +99,5 @@ Below is a sample bill of materials with part numbers from Digi-Key.
   SN74HCT08N | Texas Instruments | 296-1606-5-ND | Quad 2 i/p AND | U2 | 1 | 0.36000 | £0.36 | IC GATE AND 4CH 2-INP 14DIP
   SN74HCT138N | Texas Instruments | 296-1608-5-ND | 3:8 decoder | U1 | 1 | 0.47000 | £0.47 | IC 3-8 LINE DECODER/DEMUX 16-DIP
   CD74HCT30E | Texas Instruments | 296-2111-5-ND | NAND 8i/p | U3 | 1 | 0.31000 | £0.31 | IC GATE NAND 1CH 8-INP 14DIP
-  CD74HCT27E | Texas Instruments | 296-41545-5-ND | Triple 3 i/p NOR | U4 | 1 | 0.46000 | £0.46 | IC GATE NOR 3CH 3-INP 14DIP
+  CD74HCT4075E | Texas Instruments | - | Triple 3 i/p OR | U4 | 1 | 0.46000 | £0.46 | IC GATE OR 3CH 3-INP 14DIP
   CD74HCT86E | Texas Instruments | 296-2133-5-ND | Qual 2 i/p XOR | U5 | 1 | 0.52000 | £0.52 | IC GATE XOR 4CH 2-INP 14DIP
