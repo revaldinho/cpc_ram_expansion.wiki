@@ -8,7 +8,6 @@ The board will co-exist with other ROM cards and uses DIP switches to enable or 
 
 ** This board is still a prototype - currently waiting for V1.01 PCBs to assemble and test.**
 
-
 # ROM Sockets
 
 Each ROM socket can take 
@@ -18,6 +17,7 @@ Each ROM socket can take
   * a 28C256 32K EEPROM
   * a 27256 32K EPROM
 
+These chips can be used in any combination.
 
 # Board Options
 
@@ -74,8 +74,30 @@ All components are placed on the top side of the board according to the picture 
 
 <img src=https://github.com/revaldinho/cpc_ram_expansion/blob/master/cpc_eightrom/releases/v1.00/cpc_eightrom_placement_annotated.png width=800>
 
-## Bill of Materials
+## Link Option
 
+The socket for U0 can be filled either with a 74HCT573 Octal latch or a 74HCT574 Octal edge-triggered register. These two parts have the same pin-out but the polarity of the clock/enable is inverted between them. There is a small 3 pin link to be made near the lower right hand side of the board to select which of these two chips you are using. Either fit a three pin header here and use a jumper, or simply solder in a metal link to connect the central pin to either the A or B pin.
+
+When using a '573 connect the central pin of L1 to the A pin. 
+
+When using a '574 fit a link between the central pin of L1 and the B pin instead.
+
+## Logic Families
+
+I recommend HCT (or A(H)CT) logic for these cards, as shown in the tables and BOM above, since they are fast enough and draw less power compared with the older LS TTL series. Of course it's perfectly ok to build the entire board with LS chips instead.
+
+It's possible to mix HCT and HC logic in the boards too. The HC parts do not have TTL compatible input stages, so generally shouldn't be used when driven by any LS TTL stages. The table below shows how HCT and HC can be mixed reliably for this board.
+
+| IC identifier | Component | HCT |  HC |
+| ------------- | --------- | --- | ---- | 
+| U0 | 74HCT573 | ✅  | 🟥  | 
+| U1 | 74HCT138 | ✅  | 🟥  | 
+| U2 | 74HCT08 | ✅  | ✅  | 
+| U3 | 74HCT30 | ✅  | ✅  | 
+| U4 | 74HCT4075 | ✅  | 🟥 | 
+| U5 | 74HCT86 | ✅  | ✅  | 
+
+## Bill of Materials
 
 Below is a sample bill of materials with part numbers from Digi-Key.
 
