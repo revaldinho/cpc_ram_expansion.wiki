@@ -6,7 +6,7 @@ The board will co-exist with other ROM cards and uses DIP switches to enable or 
 
 # Status
 
-** This board is still a prototype - currently waiting for V1.01 PCBs to assemble and test.**
+**This board is still a prototype - currently waiting for V1.01 PCBs to assemble and test.**
 
 # ROM Sockets
 
