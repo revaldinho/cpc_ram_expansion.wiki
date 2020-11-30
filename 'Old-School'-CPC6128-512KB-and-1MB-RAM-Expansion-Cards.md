@@ -188,6 +188,24 @@ The ICs assignments are listed below
 | SRAM0 | AS6C4008-55PCN | 512K x 8 SRAM |
 | SRAM0 | AS6C4008-55PCN | 512K x 8 SRAM |
  
+## Logic Families
+
+I recommend HCT (or A(H)CT) logic for these cards, as shown in the tables and BOM above, since they are fast enough and draw less power compared with the older LS TTL series. Of course it's perfectly ok to build the entire board with LS chips instead.
+
+It's possible to mix HCT and HC logic in the boards too. The HC parts do not have TTL compatible input stages, so generally shouldn't be used when driven by any LS TTL stages. The table below shows how HCT and HC can be mixed reliably for the 1MByte RAM board.
+
+| IC identifier | Component | HCT |  HC |
+| ------------- | --------- | --- | ---- | 
+| U0 | 74HCT32 | ✅  | 🟥  | 
+| U1 | 74HCT02 | ✅  | 🟥  | 
+| U2 | 74HCT10 | ✅  | 🟥  | 
+| U3 | 74HCT00 | ✅  | ✅  | 
+| U4 | 74HCT00 | ✅  | ✅  | 
+| U5 | 74HCT00 | ✅  | 🟥  | 
+| U6 | 74HCT75 | ✅  | 🟥  | 
+| U7 | 74HCT574 | ✅  | 🟥 | 
+| U8 | 74HCT02 | ✅  | 🟥  | 
+
 ## LICENSE
 
 All programs and data files in this project are made available under the terms of the [GNU General Public License v3](https://github.com/revaldinho/cpc_ram_expansion/blob/master/LICENSE).
