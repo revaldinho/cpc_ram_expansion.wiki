@@ -1,5 +1,5 @@
 
-<img src=https://github.com/revaldinho/cpc_ram_expansion/blob/master/cpc_eightrom/releases/v1.01/cpc_eightrom_v1.01_top.png width=800>
+<img src=https://github.com/revaldinho/cpc_ram_expansion/blob/master/cpc_eightrom/releases/v1.01/cpc_eightrom_top.png width=600>
 
 
 This project is a ROM expansion board for the Amstrad CPC computers which is built entirely from 74 Series logic - no CPLDs or GALs or PALs to program here. 
