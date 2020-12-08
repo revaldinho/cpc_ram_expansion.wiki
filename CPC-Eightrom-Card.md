@@ -1,3 +1,7 @@
+
+<img src=https://github.com/revaldinho/cpc_ram_expansion/blob/master/cpc_eightrom/releases/v1.01/cpc_eightrom_v1.01_top.png width=800>
+
+
 This project is a ROM expansion board for the Amstrad CPC computers which is built entirely from 74 Series logic - no CPLDs or GALs or PALs to program here. 
 
 Although only 4 sockets are provided each can be filled with a 'double size' ROM to provide the equivalent of 8 classic 16KByte Amstrad ROMs.
@@ -72,15 +76,7 @@ All programs and data files in this project are made available under the terms o
 
 All components are placed on the top side of the board according to the picture below.
 
-<img src=https://github.com/revaldinho/cpc_ram_expansion/blob/master/cpc_eightrom/releases/v1.00/cpc_eightrom_placement_annotated.png width=800>
-
-## Link Option
-
-The socket for U0 can be filled either with a 74HCT573 Octal latch or a 74HCT574 Octal edge-triggered register. These two parts have the same pin-out but the polarity of the clock/enable is inverted between them. There is a small 3 pin link to be made near the lower right hand side of the board to select which of these two chips you are using. Either fit a three pin header here and use a jumper, or simply solder in a metal link to connect the central pin to either the A or B pin.
-
-When using a '573 connect the central pin of L1 to the A pin. 
-
-When using a '574 fit a link between the central pin of L1 and the B pin instead.
+<img src=https://github.com/revaldinho/cpc_ram_expansion/blob/master/cpc_eightrom/releases/v1.01/cpc_eightrom_placement_annotated.jpg width=800>
 
 ## Logic Families
 
