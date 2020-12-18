@@ -152,7 +152,7 @@ The following is a complete bill of materials for all other components from the 
 |1	|2	  |1450-1027-ND	 |IC SRAM 4M PARALLEL 32DIP	   |512K x 8 SRAM	  |3.6	     |7.2           |
 |2	|1	  |P15803CT-ND	 |CAP ALUM 22UF 20% 25V RADIAL	   |Electolytic Cap	  |0.2	     |0.2           |
 |3	|1	  |3M157291-ND	 |CONN HEADER 50POS DL R/A GOLD	   |Right Angle MX4 Conn. |0.82	     |0.82          |
-|4	|1	  |TBD |IC FF D-TYPE SNGL 8BIT 16DIP	   |74HCT574	          |0.45	     |0.45          |
+|4	|1	  |296-1623-5-ND |IC FF D-TYPE SNGL 8BIT 16DIP	   |74HCT574	          |0.56	     |0.56          |
 |5	|1	  |296-2136-5-ND |IC DUAL 2BIT BISTABLE LTCH 16DIP |74HCT75	          |0.76	     |0.76          |
 |6	|3	  |296-1603-5-ND |IC GATE NAND 4CH 2-INP 14DIP	   |74HCT00	          |0.35	     |1.05          |
 |7	|1	  |296-2086-5-ND |IC GATE NAND 3CH 3-INP 14DIP	   |74HCT10	          |0.43	     |0.43          |
@@ -161,9 +161,9 @@ The following is a complete bill of materials for all other components from the 
 |10	|2	  |AE10354-ND	 |CONN IC DIP SOCKET 32POS TIN	   |SRAM Socket	          |0.35	     |0.70          |
 |11	|7	  |609-4712-ND	 |CONN IC DIP SOCKET 14POS TIN	   |IC Sockets	          |0.2	     |1.4           |
 |12	|1	  |609-4713-ND	 |CONN IC DIP SOCKET 16POS TIN	   |IC Sockets	          |0.22	     |0.22          |
-|13	|1	  |TBD	 |CONN IC DIP SOCKET 20POS TIN	   |IC Sockets	          |0.22	     |0.22          |
+|13	|1	  |609-4714-ND	 |CONN IC DIP SOCKET 20POS TIN	   |IC Sockets	          |0.29	     |0.29          |
 |14	|9	  |BC1154CT-ND	 |CAP CER 0.1UF 25V Y5V RADIAL	   |Decoupling Caps	  |0.19	     |1.71          |
-|       |         |              |                                 |                      |Total     |16.21         |
+|       |         |              |                                 |                      |Total     |16.39         |
 
 #### Component Placement
 
