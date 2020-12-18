@@ -159,11 +159,11 @@ The following is a complete bill of materials for all other components from the 
 |8	|2	  |296-8380-5-ND |IC GATE NOR 4CH 2-INP 14DIP	   |74HCT02	          |0.35	     |0.70          |
 |9	|1	  |296-1615-5-ND |IC GATE OR 4CH 2-INP 14DIP	   |74HCT32	          |0.35	     |0.35          |
 |10	|2	  |AE10354-ND	 |CONN IC DIP SOCKET 32POS TIN	   |SRAM Socket	          |0.35	     |0.70          |
-|11	|6	  |609-4712-ND	 |CONN IC DIP SOCKET 14POS TIN	   |IC Sockets	          |0.2	     |1.2           |
+|11	|7	  |609-4712-ND	 |CONN IC DIP SOCKET 14POS TIN	   |IC Sockets	          |0.2	     |1.4           |
 |12	|1	  |609-4713-ND	 |CONN IC DIP SOCKET 16POS TIN	   |IC Sockets	          |0.22	     |0.22          |
 |13	|1	  |TBD	 |CONN IC DIP SOCKET 20POS TIN	   |IC Sockets	          |0.22	     |0.22          |
 |14	|9	  |BC1154CT-ND	 |CAP CER 0.1UF 25V Y5V RADIAL	   |Decoupling Caps	  |0.19	     |1.71          |
-|       |         |              |                                 |                      |Total     |16.01         |
+|       |         |              |                                 |                      |Total     |16.21         |
 
 #### Component Placement
 
