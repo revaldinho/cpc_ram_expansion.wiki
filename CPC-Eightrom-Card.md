@@ -115,3 +115,9 @@ Below is a sample bill of materials with part numbers from Digi-Key.
   CD74HCT30E | Texas Instruments | 296-2111-5-ND | NAND 8i/p | U3 | 1 | 0.31000 | £0.31 | IC GATE NAND 1CH 8-INP 14DIP
   CD74HCT4075E | Texas Instruments | ‎296-2157-5-ND‎ | Triple 3 i/p OR | U4 | 1 | 0.69000 | £0.69 | IC GATE OR 3CH 3-INP 14DIP
   CD74HCT86E | Texas Instruments | 296-2133-5-ND | Qual 2 i/p XOR | U5 | 1 | 0.52000 | £0.52 | IC GATE XOR 4CH 2-INP 14DIP
+
+
+## Gallery
+
+<img src=https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/EightROM_with_display.jpeg width=800>
+<img src=https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/EightROM_board.jpeg width=800>
