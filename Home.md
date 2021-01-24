@@ -19,7 +19,7 @@ In fact there are several mini-projects in here now, divided into 3 categories:
 
  * [CPC Expansion backplanes](https://github.com/revaldinho/cpc_ram_expansion/blob/master/cpc_backplane/README.md "CPC Expansion backplane")- 3 slot and 4 slot expansion boards, with pass through IDC header or edge connectors.
 
-All of the above projects have been built and tested unless noted otherwise on the individual pages.
+All of the above projects have been built and tested.
 
 Eagle PCB files and zipped archives suitable for getting boards made are included in the  [Eagle Releases](https://github.com/revaldinho/cpc_ram_expansion/blob/master/eagle_releases) subdirectory.
 
