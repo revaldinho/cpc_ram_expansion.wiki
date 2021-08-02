@@ -25,6 +25,15 @@ Eagle PCB files and zipped archives suitable for getting boards made are include
 
 All programs and data files in this project are made available under the terms of the [GNU General Public License v3](https://github.com/revaldinho/cpc_ram_expansion/blob/master/LICENSE).
 
+## Additional CPC Projects
+
+As well as the projects in this repository, I have several other CPC projects which have repositories of their own:
+
+ * [CPC_CPUCARD](https://github.com/revaldinho/cpc_cpucard/wiki) - an external ZIF socket for CPU test and development work
+ * [CPC-CPLINK](https://github.com/revaldinho/cpc-cplink/wiki) - a card for hookup to a RaspberryPi co-processor
+ * [Z80TUBE](https://github.com/revaldinho/z80tube) - a card for hookup to an Acorn 2nd Processor, or PiTubeDirect
+ * [CPC_PASCAL](https://github.com/revaldinho/cpc_pascal) - software utilities for HiSoft Pascal and some short BCPL programs
+
 ## Gallery
 ![Family Photo](https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_Exp_card_family_photo%201.jpg)
 *Family Photo showing Expansion backplane, Fourrom and Sixrom cards and the Old School 74 Series RAM Expansion*
