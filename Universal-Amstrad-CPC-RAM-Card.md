@@ -23,9 +23,7 @@ The boards are fully compatible with the DK'Tronics/Amstrad bank switching schem
 
 ## Current Status
 
-The 512KB RAM Card has been available for some time, the firmware is fully tested and good for all applications as described in the release notes. 
-
-The 1MByte Card is new and firmware is currently going through beta testing.
+Both RAM Cards have been available for some time, the firmware is fully tested and good for all applications as described in the release notes. 
 
 ## License
 
