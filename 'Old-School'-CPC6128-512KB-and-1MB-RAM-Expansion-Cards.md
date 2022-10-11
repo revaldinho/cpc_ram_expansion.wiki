@@ -7,7 +7,9 @@ This project contains two RAM cards suitable for Amstrad CPC6128 and Plus comput
 
 Both boards use only standard 74 Series logic ICs and either one or two SRAM chips. There are no devices which need programming and all parts are in through-hole packages to make for a board which is easily assembled even by a beginner.
 
-The cards support all 6128, 464 Plus and 6128 Plus machines but are _not_ suitable for the older 464 and 664 computers. For those machines please see my Universal RAM Cards.
+The cards support all 6128, 464 Plus and 6128 Plus machines(*) but are _not_ suitable for the older 464 and 664 computers. For those machines please see my Universal RAM Cards.
+
+(*) Plus compatibility is limited to software which doesn't remap the ASIC register bank into the RAM space without first disabling expansion RAM.
 
 The bare PCBs are available from SeeedStudio via their [Seeed Gallery](https://www.seeedstudio.io/Amstrad-CPC6128-512K-RAM-Expansion-Card-g-1136535) pages. Alternatively all Eagle .brd files and zipped archives of Gerbers are available in this repository's [Eagle Releases Directory](https://github.com/revaldinho/cpc_ram_expansion/blob/master/eagle_releases) directory for you to have PCBs made wherever you choose.
 
@@ -38,7 +40,7 @@ The bank switching schemes for the 6128 and Plus machines are illustrated in the
  
 Note that bank 0 would normally select the single 64K expansion bank already in a 6128, but when the card is attached this bank is disabled and the first bank in the external expansion is accessed instead. In any case the total memory available with the card fitted is 576KBytes: the 64K internal RAM and the 512K external.
 
-In the special case '**' marked in column '011' internal memory at 0x4000-0x7FFF is remapped to 0xC000-0xFFFF. This is handled internally in the CPC6128 and plus machines. The 464 and 664 don't perform this remapping. Further, the 464 and 664 do not write protect internal RAM when external memory is accessed. On the original DK-Tronics expansions these two issues were handled by backdriving the A15 and MREQ* signals on the bus, overdriving the values from the Z80 CPU in an electrical conflict. The Old School card doesn't do this, in common with most of the modern RAM expansions. So the card is compatible only with 6128 and the later CPC Plus machines. See later for a special 464 (CPLD based) expansion card. 
+In the special case '**' marked in column '011' internal memory at 0x4000-0x7FFF is remapped to 0xC000-0xFFFF. This is handled internally in the CPC6128 and plus machines. The 464 and 664 don't perform this remapping. Further, the 464 and 664 do not write protect internal RAM when external memory is accessed. On the original DK-Tronics expansions these two issues were handled by backdriving the A15 and MREQ* signals on the bus, overdriving the values from the Z80 CPU in an electrical conflict. The Old School card doesn't do this, in common with most of the modern RAM expansions. So the card is compatible only with 6128 and the later CPC Plus machines, with the note on Plus restrictions above. See later for a special 464 (CPLD based) expansion card. 
 
 ## Expanded Addressing
 
