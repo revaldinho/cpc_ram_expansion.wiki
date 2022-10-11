@@ -7,9 +7,9 @@ This project contains two RAM cards suitable for Amstrad CPC6128 and Plus comput
 
 Both boards use only standard 74 Series logic ICs and either one or two SRAM chips. There are no devices which need programming and all parts are in through-hole packages to make for a board which is easily assembled even by a beginner.
 
-The cards support all 6128, 464 Plus and 6128 Plus machines(*) but are _not_ suitable for the older 464 and 664 computers. For those machines please see my Universal RAM Cards.
+The cards are _not_ suitable for older 464 and 664 computers - for those machines please see my Universal RAM Cards.
 
-(*) Plus compatibility is limited to software which doesn't remap the ASIC register bank into the RAM space without first disabling expansion RAM.
+The cards support all 6128, and 464 Plus and 6128 Plus machines running standard CPC software. For software using the more advanced features of the CPC Plus, the cards are fully compatible provided that the software disables the expansion card before remapping the ASIC register block into the memory map.  On the Plus itself the ASIC takes care of this in hardware.
 
 The bare PCBs are available from SeeedStudio via their [Seeed Gallery](https://www.seeedstudio.io/Amstrad-CPC6128-512K-RAM-Expansion-Card-g-1136535) pages. Alternatively all Eagle .brd files and zipped archives of Gerbers are available in this repository's [Eagle Releases Directory](https://github.com/revaldinho/cpc_ram_expansion/blob/master/eagle_releases) directory for you to have PCBs made wherever you choose.
 

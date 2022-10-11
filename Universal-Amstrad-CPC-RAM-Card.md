@@ -11,8 +11,6 @@ DIP switches are used to select three different main modes of operation
 - 464/664 DK'Tronics compatible mode
 - 464/664 Amstrad C3 (FutureOS) compatible mode
 
-(*) Compatibility with Plus machines running CPC software - any software using advanced Plus-only features and specifically enabling the ASIC register block are incompatible with this and other legacy expansion cards
-
 For 464/664 computers, these cards provides full DK'Tronics compatibility in common with other expansions. To achieve this, the universal cards have to backdrive the electrical signals (as the DK'Tronics cards did) in order to write protect CPC RAM when writing to the expansion RAM. 
 
 The unique feature of these cards compared with other CPC464/664 cards is that is they are able to mimic the CPC6128's video mode 'C3' operation. No other cards, including the original DK'Tronics cards, are able to do this. This allows CPC464/664's expanded with these universal cards to be able to run FutureOS and other software which depend on this mode - something which was previously possible only with actual 6128s.
@@ -23,9 +21,15 @@ Full documentation for the 512KByte card is included in the [release notes for t
 
 A more comprehensive [User Manual and Technical Documentation](https://github.com/revaldinho/cpc_ram_expansion/blob/master/cpc_ram_expansion1mb/doc/Revaldinho%20Universal%201MByte%20RAM%20Card%20User%20Guide%20and%20Technical%20Documentation.pdf) document is provided for the 1MByte card.
 
+
 ## DK'Tronics Compatibility
 
 The boards are fully compatible with the DK'Tronics/Amstrad bank switching schemes described in the [DK'Tronics Peripheral Technical Manual](http://www.cpcwiki.eu/imgs/8/83/DK%27Tronics_Peripheral_-_Technical_Manual_%28Edition_1%29.pdf).
+
+## CPC Plus compatibility
+
+(*) These cards are fully compatible with the CPC Plus machines when running standard CPC software. When running software which takes advantage of the new Plus hardware features, compatibility is limited to software which disables the RAM expansion before remapping the ASIC register bank into the memory map area at 0x400-0x7FFF. If the software doesn't do this then writes to the register bank also go to expansion RAM and reads from both will clash.
+
 
 ## Construction Notes
 
