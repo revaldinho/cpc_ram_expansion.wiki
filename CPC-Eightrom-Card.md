@@ -16,8 +16,12 @@ Each ROM socket can take
   * a 27128 16K EPROM (the classic AMSTRAD ROM size)
   * a 28C256 32K EEPROM
   * a 27256 32K EPROM
+  * a 27C256 32K OTP EPROM
+  * a 27SF256 32K flash programmable EEPROM
 
 These chips can be used in any combination.
+
+NB When using 27SF256 parts, the 'EPROM' type should be selected rather than 'EEPROM' (see ROM Type Selection below). Although these parts are technically EEPROMS, they are designed to be fully pin compatible replacements for the older 27256 series EPROMs.
 
 # Board Options
 
@@ -48,6 +52,7 @@ The second set of 4 DIP switches (DIP B) controls the type of ROM in each socket
    2  |  EPROM | EEPROM | Skt23
    3  |  EPROM | EEPROM | Skt45
    4  |  EPROM | EEPROM | Skt67
+
 
 ## Bank Selection
 
