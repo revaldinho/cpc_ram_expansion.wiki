@@ -13,12 +13,6 @@ Each ROM socket can take
   * a 28C256 32K EEPROM
   * a 27256 32K EPROM
 
-The standard CPLD firmware is optimized for use with 28C256 EEPROMs. Each of these can hold two classic ROMs which are mapped into the upper and lower address ranges for the socket and can be enabled or disabled individually.
-
-When using a 2764 or 27128 the ROM selection switch (see below) should be set to select only the low ROM for that socket to avoid the ROM appearing twice in the Amstrad's address space.
-
-A 27256 EPROM has the capacity to hold two classic ROMs but only half of the ROM can be used because these parts are not pin compatible with the preferred 28C256 EEPROM. So, these parts can be used to hold one classic ROM which is usually programmed in both upper and lower halves of the IC. The DIP switches should be set then to enable only the upper half. 
-
 # DIP Switch Selection
 
 DIP switches 1-6 are used to enable ROMs according to the following table
@@ -41,13 +35,21 @@ DIP switches 7-8 select the ROM numbers to be assigned to each socket as follows
   ON   | OFF  | ROM 1, ROM 2 | ROM 3, ROM 4 | ROM 5, ROM 6 | ROMs 1-6 in first ROM bank, no lower ROM or Firmware replacement
   ON   | ON   | ROM 8, ROM 9 | ROM 10, ROM 11 | ROM 12, ROM 13 | ROMs 8-13 in second ROM bank, still FOS compatible
 
+# EPROM or EEPROM Selection
+
+Although the 28xxx series and 27xxx series are otherwise fully compatible, there is a minor difference in pinout which places the most significant address bit of the EPROM types onto the Write Enable pin of the EEPROMs. To manage this each ROM socket is provided with a two pin link. When using an EEPROM in the socket, leave the two pins of the link open. When using an EPROM, use a jumper header to bridge the two pins.
+
+## V1.00 Card
+
+On the older V1.00 Card, a 27256 EPROM has the capacity to hold two classic ROMs but only half of the ROM can be used because these parts are not pin compatible with the preferred 28C256 EEPROM. So, these parts can be used to hold one classic ROM which is usually programmed in both upper and lower halves of the IC. The DIP switches should be set then to enable only the upper half. This limitation is removed in the V1.1 card.
+
 ## License
 
 All programs and data files in this project are made available under the terms of the [GNU General Public License v3](https://github.com/revaldinho/cpc_ram_expansion/blob/master/LICENSE).
 
 ## Gallery
 
-
+<img src=https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_SIXROM_V1.10_top.png width=800>
 <img src=https://github.com/revaldinho/cpc_ram_expansion/blob/master/img/CPC_SIXROM_place.png width=800>
 
 
