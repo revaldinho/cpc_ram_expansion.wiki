@@ -12,6 +12,7 @@ Each ROM socket can take
   * a 27128 16K EPROM (the classic AMSTRAD ROM size)
   * a 28C256 32K EEPROM
   * a 27256 32K EPROM
+  * a 27SF256 32K Flash EPROM
 
 # DIP Switch Selection
 
@@ -37,11 +38,9 @@ DIP switches 7-8 select the ROM numbers to be assigned to each socket as follows
 
 # Links for EPROM or EEPROM Selection
 
-Although the 28xxx series and 27xxx series are otherwise fully compatible, there is a minor difference in pinout which places the most significant address bit of the EPROM types onto the Write Enable pin of the EEPROMs. To manage this each ROM socket is provided with a two pin link. When using an EEPROM in the socket, leave the two pins of the link open. When using an EPROM, use a jumper header to bridge the two pins.
+Although the 28xxx series and 27xxx series are otherwise fully compatible, there is a minor difference in pinout which places the most significant address bit of the EPROM types onto the Write Enable pin of the EEPROMs. The updated V1.10 board places a 2 pin link next to each ROM socket. When using an EEPROM in the socket, leave the two pins of the link open. When using an 27xxx EPROM, use a jumper header to bridge the two pins.
 
-## V1.00 Card
-
-On the older V1.00 Card, a 27256 EPROM has the capacity to hold two classic ROMs but only half of the ROM can be used because of the pinout differences described above. So, these parts can be used to hold one classic ROM which is usually programmed in both upper and lower halves of the IC. The DIP switches should be set then to enable only the upper half. This limitation is removed in the V1.10 card.
+(On the older V1.00 Card, only half of a 27256 EPROM can be used because of the pinout differences described above. So, these parts can be used to hold one classic ROM which is usually programmed in both upper and lower halves of the IC. The DIP switches should be set then to enable only the upper half.)
 
 ## License
 
