@@ -63,6 +63,7 @@ Although the 28xxx series and 27xxx series are otherwise fully compatible, there
 | CPLD		| CPLD	                | Xilinx XC9536	        | PLCC 44	| 1	| Xilinx XC9572-PC44                     |
 | CONN1		| MX4 Header Connector  | R/A Rect. Male Con.	| 50W	        | 1	| 	                                 |
 | D0		| RAMDIS connection     | Signal Diode          | 1N4148	| 1	| 1N4007                                 |
+| C22UF         | Board decoupling      | Electolytic Cap.      | 22uF          | 1     |                                        |
 
 ## License
 
