@@ -51,7 +51,7 @@ Although the 28xxx series and 27xxx series are otherwise fully compatible, there
 
 | Component	| Function	        | Item	                | Value		| Qty	| Alternative Part                       |
 | ------------- | --------------------- | --------------------- | ------------- | ----- | -------------------------------------- |
-| R10K_0-2	| Pull-up Resistor	| 10K 1/4 W	        | 3		|       | Any resistor between ~3K3 and 50K	 |
+| R10K_0-2	| Pull-up       	| Resistor	        | 10K 1/4W	| 3     | Any resistor between ~3K3 and 50K	 |
 | LK0-2		| Link pins	        | PCB Pins	        | 2		| 3	| 	                                 |
 | LK0-2		| Link header	        | Jumper Header	        | -		| 3	| 	                                 |
 | ROM01,23,45	| ROM sockets	        | DIL Socket	        | 28W		| 3	| 	                                 |
