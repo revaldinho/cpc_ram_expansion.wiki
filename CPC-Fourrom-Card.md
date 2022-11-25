@@ -4,7 +4,7 @@ This project is a CPLD-based ROM expansion board. Although only 2 sockets are pr
 
 The board will co-exist with other ROM cards and uses DIP switches to enable or disable ROMs individually and to select how the ROMs on the card will be numbered to avoid clashes with other cards.
 
-This card isn't recommended for new builds - better to use the [CPC Sixrom Card](https://github.com/revaldinho/cpc_ram_expansion/wiki/CPC-Sixrom-Card) instead which fits another socket into a board barely any larger. However, this card does have one small advantage over the larger one: it can make full use of 32K EEPROM and EPROM parts using the standard firmware and DIP selections.
+This card isn't recommended for new builds - better to use the [CPC Sixrom Card](https://github.com/revaldinho/cpc_ram_expansion/wiki/CPC-Sixrom-Card) instead which fits another socket into a board barely any larger. 
 
 # ROM Selection Logic
 
