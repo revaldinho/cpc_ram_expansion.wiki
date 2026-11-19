@@ -30,6 +30,22 @@ The boards are fully compatible with the DK'Tronics/Amstrad bank switching schem
 
 (*) These cards are fully compatible with the CPC Plus machines when running standard CPC software. When running software which takes advantage of the new Plus hardware features, compatibility is limited to software which disables the RAM expansion before remapping the ASIC register bank into the memory map area at 0x400-0x7FFF. If the software doesn't do this then writes to the register bank also go to expansion RAM and reads from both will clash.
 
+## Notes on the latest RC-4-Delta Release
+
+In the latest release the CPLD logic has been simplified so that the card supports only two modes and only DIP1 is used to select between them.
+
+The two modes are
+
+o CPC6128 mode
+o CPC464 mode
+
+In CPC6128 mode the full 1MB of RAM is available to the user.
+
+In CPC464 the card operates in full shadow mode, reserving 64KB for shadow operation and providing 960KB for the user.
+
+Moving to this simpler scheme has been done to be able to make a single source file compile for both XC9536 and XC9572 CPLDs. These CPLDs are long since discontinued, so having compatibility with both just improves the chances (and cost) of getting hold of any.
+
+Long term testing has shown no advantage in using partial shadow over full shadow mode. Similarly, dropping the original dk'Tronnics mode, which made more RAM available at the expense of a not 100% compatible 'C3' mode, is no great loss as dk'Tronics own original software (bank manager and Silicon Disk) only supported 512KB mode. All software runs fine in the full shadow mode.
 
 ## Construction Notes
 
