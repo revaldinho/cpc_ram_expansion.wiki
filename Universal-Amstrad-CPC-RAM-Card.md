@@ -45,11 +45,11 @@ The card supports just two modes now
 
 In CPC6128 mode the full 1MB of RAM is available to the user.
 
-In CPC464 the card operates in full shadow mode, reserving 64KB for shadow operation and providing 960KB for the user.
+In CPC464 mode the card operates in full shadow mode, reserving 64KB for shadow operation and providing 960KB for the user.
 
 Moving to this simpler scheme has been done to make a single source file compile for both XC9536 and XC9572 CPLDs. These CPLDs are long since discontinued, so having compatibility with both just improves the chances (and cost) of getting hold of any.
 
-Long term testing has shown no advantage in using partial shadow over full shadow mode. Similarly, dropping the original dk'Tronnics mode, which made more RAM available at the expense of a not 100% compatible 'C3' mode, is no great loss as dk'Tronics own original software (bank manager and Silicon Disk) only supported 512KB mode. All software runs fine in the full shadow mode.
+Long term testing has shown no advantage in using partial shadow over full shadow mode. Similarly, dropping the original dk'Tronics mode, which made more RAM available at the expense of a not 100% compatible 'C3' mode, is no great loss as dk'Tronics own original software (bank manager and Silicon Disk) only supported 512KB RAM. All software runs fine in the full shadow mode.
 
 ### Universal 512KB Card (RC-8-Hawk Release)
 
