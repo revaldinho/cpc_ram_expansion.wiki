@@ -30,22 +30,43 @@ The boards are fully compatible with the DK'Tronics/Amstrad bank switching schem
 
 (*) These cards are fully compatible with the CPC Plus machines when running standard CPC software. When running software which takes advantage of the new Plus hardware features, compatibility is limited to software which disables the RAM expansion before remapping the ASIC register bank into the memory map area at 0x400-0x7FFF. If the software doesn't do this then writes to the register bank also go to expansion RAM and reads from both will clash.
 
-## Notes on the latest RC-4-Delta Release
+## Notes on the latest RC-4-Delta (1MB) and RC-8-Hawk (512KB) Releases
 
-In the latest release the CPLD logic has been simplified so that the card supports only two modes and only DIP1 is used to select between them.
+In the latest release the CPLD logic has been simplified so that the cards supports fewer modes and use only a subset of the DIP switches to select between them.
 
-The two modes are
+### Universal 1MB Card (RC-4-Delta release)
 
-o CPC6128 mode
-o CPC464 mode
+The card supports just two modes now
+
+| DIP1 | DIP2 | DIP3 | DIP4 | Mode  |
+|--|--|--|--|--|
+| 0 | X | X | X | 6128 Mode |
+| 1 | X | X | X | 464/664 Mode |
 
 In CPC6128 mode the full 1MB of RAM is available to the user.
 
 In CPC464 the card operates in full shadow mode, reserving 64KB for shadow operation and providing 960KB for the user.
 
-Moving to this simpler scheme has been done to be able to make a single source file compile for both XC9536 and XC9572 CPLDs. These CPLDs are long since discontinued, so having compatibility with both just improves the chances (and cost) of getting hold of any.
+Moving to this simpler scheme has been done to make a single source file compile for both XC9536 and XC9572 CPLDs. These CPLDs are long since discontinued, so having compatibility with both just improves the chances (and cost) of getting hold of any.
 
 Long term testing has shown no advantage in using partial shadow over full shadow mode. Similarly, dropping the original dk'Tronnics mode, which made more RAM available at the expense of a not 100% compatible 'C3' mode, is no great loss as dk'Tronics own original software (bank manager and Silicon Disk) only supported 512KB mode. All software runs fine in the full shadow mode.
+
+### Universal 512KB Card (RC-8-Hawk Release)
+
+The card supports the following modes 
+
+| DIP1 | DIP2 | DIP3 | DIP4 | Mode  |
+|--|--|--|--|--|
+| 0 | 0 | X | X | 6128 Mode |
+| 1 | 0 | X | X | 464/664 DK'Tronics Mode |
+| 0 | 1 | X | X | 464/664 Full Shadow Mode (low shadow bank) |
+| 1 | 1 | X | X | 464/664 Full Shadow Mode (high shadow bank) |
+
+Again, CPC6128 mode provides the full 512KB with no restrictions.
+
+On the CPC464, some software may also require a full 512KB, or at least may need access to RAM in one or both of the banks which can be reserved for shadow RAM. The 1MB card has no problem supporting this, but on the smaller card the only way to do so is to continue with support for the DK'Tronics mode.
+
+The card still supports full shadow mode for the CPC464 and the user can select whether the shadow bank is taken from high or low in the memory map. For most software it won't matter but, for example, Dk'Tronics silicon disk software expects to find RAM in banks 0x04-0x07 and their Bank Manager software expects it in 0x00-0x03. 
 
 ## Construction Notes
 
